@@ -1,0 +1,10 @@
+# Install compatible versions
+!pip install \
+  langchain==0.1.16 \
+  langchain-core==0.1.52 \
+  langchain-community==0.0.34 \
+  langchain-huggingface==0.0.3 \
+  chromadb \
+  sentence-transformers \
+  langchain-groq
+!pip install pypdf
